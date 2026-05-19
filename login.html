@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Created By SanikaCoder -->
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Login Page</title>
+   <link rel="stylesheet" href="loginstyle.css">
+   <!-- Font awesome import -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
+</head>
+<body>
+   <div class="box">
+      <div class="login">
+         <div class="loginBx">
+            <h2><i class="fa-solid fa-right-to-bracket"></i> Login <i class="fa-solid fa-heart"></i></h2>
+            <input type="text" placeholder="Username">
+            <input type="password" id="tutorial" placeholder="Password">
+            <button onclick="protectpasscode()">LOG IN</button>
+            <div class="group">
+               
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--<button onclick="protectpasscode()">CHECK</button>-->
+         <script>
+            function protectpasscode() {
+               const result = document.getElementById("tutorial").value;
+               let passcode = "LSD@2023";
+               let space = '';
+               if (result == space) {
+                  alert("Type passcode")
+               } else {
+                  if (result == passcode) {
+                     location.href="mainpage.html";
+                  } else {
+                     alert("Incorrect Passcode");
+                     location.reload();
+                  }
+               }
+            }
+         </script>
+</body>
+</html>
